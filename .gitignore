@@ -1,0 +1,54 @@
+# Environment / secrets — NEVER commit these
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Database (dev SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated data (re-run generate_dataset.py to reproduce)
+data/synthetic_events.json
+
+# Chroma vector store (re-indexes from DB on startup)
+chroma_db/
+*.chroma/
+
+# Dashboard (Node)
+dashboard/node_modules/
+dashboard/.next/
+dashboard/dist/
+dashboard/build/
+dashboard/.env.local
+
+# Type-checker config (local dev only)
+pyrefly.toml
+
+# macOS
+**/.DS_Store
